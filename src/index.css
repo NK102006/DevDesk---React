@@ -1,0 +1,111 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  width: 100%;
+  background-color: #000;
+  padding-top: 50px;
+  padding-left: 60px;
+  padding-bottom: 50px;
+  
+}
+
+.card{
+  height: 300px;
+  width: 300px;
+  border-radius: 30px;
+  background: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 1px 1px rgb(118, 118, 118);
+}
+
+.top{
+  display: flex;
+  justify-content: space-between;
+}
+
+.top button{
+  width: 60px;
+  height: 30px;
+  margin-top: 15px;
+  align-items: center;
+  border-radius: 5px;
+  border: 1px solid rgb(165, 165, 165);
+  opacity: 50%;
+}
+
+.top img{
+  height: 50px;
+  width: 50px;
+  border: 1px solid rgb(117, 116, 116);
+  padding: 5px;
+  border-radius: 50%;
+}
+
+
+
+.content .level{
+  display: flex;
+  margin-top: 5px;
+}
+
+.content .l1{
+  height: 15px;
+  width: 70px;
+  background: #d3d2d2;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 12px;
+
+}
+
+.content .l2{
+  height: 15px;
+  width: 80px;
+  background: #d3d2d2;
+  text-align: center;
+  border-radius: 5px;
+  margin-left: 10px;
+  font-size: 12px;
+}
+
+.content span{
+  font-size: 8px;
+  opacity: 50%;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid black ;
+  padding-top: 10px;
+}
+
+.footer span{
+  font-size: 10px;
+  opacity: 50%;
+}
+
+.footer button{
+  height: 25px;
+  width: 100px;
+  background: #000;
+  color: white;
+  border: 1px solid rgba(39, 38, 38, 0.21);
+  border-radius: 5px;
+}
